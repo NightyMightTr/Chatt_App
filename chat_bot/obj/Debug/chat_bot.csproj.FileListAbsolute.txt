@@ -1,0 +1,14 @@
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\bin\Debug\chat_bot.exe.config
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\bin\Debug\chat_bot.exe
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\bin\Debug\chat_bot.pdb
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\bin\Debug\Newtonsoft.Json.dll
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\bin\Debug\Newtonsoft.Json.xml
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\obj\Debug\chat_bot.csproj.AssemblyReference.cache
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\obj\Debug\chat_bot.Form1.resources
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\obj\Debug\chat_bot.Properties.Resources.resources
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\obj\Debug\chat_bot.csproj.GenerateResource.cache
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\obj\Debug\chat_bot.csproj.CoreCompileInputs.cache
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\obj\Debug\chat_bot.csproj.Up2Date
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\obj\Debug\chat_bot.exe
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\obj\Debug\chat_bot.pdb
+C:\Users\musta\Desktop\KeyLOgger\chat_bot\chat_bot\obj\Debug\chat_bot.exe.config
